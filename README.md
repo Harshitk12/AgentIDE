@@ -20,9 +20,9 @@ A minimal, feature-rich desktop code editor built with **Electron**, **React**, 
 
 ## 📸 Layout
 
-```
-![alt text](image.png)
-```
+
+![IDE Screenshot](image.png)
+
 
 ---
 
