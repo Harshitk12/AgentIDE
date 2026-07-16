@@ -21,18 +21,7 @@ A minimal, feature-rich desktop code editor built with **Electron**, **React**, 
 ## 📸 Layout
 
 ```
-┌─────────────────────────────────────────────────────────┐
-│  Title Bar                                              │
-├──────────┬──────────────────────────────┬───────────────┤
-│          │                              │               │
-│ File     │   Monaco Editor              │  Gemini AI    │
-│ Explorer │   (55% width)                │  Chat Panel   │
-│ (20%)    │                              │  (25%)        │
-│          ├──────────────────────────────┤               │
-│          │   Integrated Terminal        │               │
-├──────────┴──────────────────────────────┴───────────────┤
-│  Status Bar  (language, encoding, terminal toggle)      │
-└─────────────────────────────────────────────────────────┘
+![alt text](image.png)
 ```
 
 ---
